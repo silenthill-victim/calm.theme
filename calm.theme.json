@@ -1,7 +1,27 @@
 {
-  "name": "Calm",
-  "author": "ClearVision Team (converted)",
-  "version": "6.9.0",
-  "description": "Calm theme converted from CSS to JSON loader format",
-  "css": "@import url('https://clearvision.github.io/ClearVision-v6/main.css');\n\n:root {\n  --main-color: #A9A9A9;\n  --hover-color: #525252;\n  --success-color: #43b581;\n  --danger-color: #982929;\n  --url-color: var(--main-color);\n  --background-image: url('https://i.postimg.cc/TPCg9Z29/9e54f24ddd7656e1725783ab23a66daa.jpg');\n  --background-shading: 100%;\n  --background-position: center;\n  --background-size: cover;\n  --background-repeat: no-repeat;\n  --background-attachment: fixed;\n  --background-brightness: 145%;\n  --background-contrast: 100%;\n  --background-saturation: 100%;\n  --background-grayscale: 0%;\n  --background-invert: 0%;\n  --background-blur: 0px;\n  --background-overlay: rgba(0,0,0,0.6);\n  --user-popout-image: url('https://clearvision.github.io/images/sapphire.jpg');\n  --user-popout-blur: 3px;\n  --user-modal-image: url('https://clearvision.github.io/images/sapphire.jpg');\n  --user-modal-blur: 3px;\n  --home-icon: url('https://clearvision.github.io/icons/discord.svg');\n  --main-font: gg sans;\n  --code-font: Consolas;\n  --channels-width: 220px;\n  --members-width: 240px;\n  --bd-blue: var(--main-color);\n  --bd-blue-hover: var(--hover-color);\n  --bd-blue-active: var(--hover-color);\n}\n"
+  "colorVariables": {
+    "main-color": "#A9A9A9",
+    "hover-color": "#525252",
+    "success-color": "#43b581",
+    "danger-color": "#982929",
+    "online-color": "#43b581",
+    "idle-color": "#faa61a",
+    "dnd-color": "#982929",
+    "streaming-color": "#593695",
+    "offline-color": "#808080"
+  },
+  "background": {
+    "image": "https://i.postimg.cc/TPCg9Z29/9e54f24ddd7656e1725783ab23a66daa.jpg",
+    "brightness": "145%",
+    "overlay": "rgba(0,0,0,0.6)",
+    "blur": "0px"
+  },
+  "fonts": {
+    "main": "gg sans",
+    "code": "Consolas"
+  },
+  "layout": {
+    "channels-width": "220px",
+    "members-width": "240px"
+  }
 }
